@@ -33,12 +33,16 @@ I want you to know that you are the most precious person in my life. Every day w
     letter: {
       headerTitle: "A New Year Letter 💌",
       headerSubtitle: "Warm wishes for 2026",
-      letterHeaderTitle: "Dear Friend",
-      letterMessage: `Dear Friend,
+      letterHeaderTitle: "Dear Trupti",
+        letterMessage: `Dear Truptey,
+As the year turns, may your days be filled with laughter, love, and new adventures.
+May every dream you chase bring you closer to happiness, and every moment become a memory worth cherishing.....
 
-  As the year turns, may your days be filled with laughter, love, and new adventures. May every dream you chase bring you closer to happiness and every moment be a memory worth cherishing.
+May this year bring you peace, happiness, and everything je tu deserve kartes....
+Stay the same—simple, strong, and special ✨
 
-  Wishing you a fantastic 2026 ahead!\n\nHappy New Year! 🎉\n`,
+Wishing you a fantastic 2026 ahead....
+  \n\nHappy New Year! 🎉\n`,
       letterSignature: "Cheers! 🎉",
       envelopeClickHint: "Click to open your New Year wish",
       specialDeliveryText: "Special Delivery 🎉",
@@ -62,9 +66,9 @@ I want you to know that you are the most precious person in my life. Every day w
       chooseTrackHint: "Choose a song to start the party ✨",
       continueButton: "Continue to Next ✨",
       tracks: [
-        { id: 1, title: "Happy New Year - ABBA", caption: "Classic vibes for a fresh start! 🎊" },
-        { id: 2, title: "Auld Lang Syne", caption: "Remember the good times and friends! 🎉" },
-        { id: 3, title: "Firework - Katy Perry", caption: "Shine bright in 2026! 🎉" }
+        { id: 1, title: "Song...", caption: "Classic vibes for a fresh start! 🎊" },
+        { id: 2, title: "Song...", caption: "Remember the good times and friends! 🎉" },
+        { id: 3, title: "Song...", caption: "Shine bright in 2026! 🎉" }
       ]
     },
 

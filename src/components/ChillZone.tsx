@@ -1,9 +1,9 @@
 import React, { useEffect, useRef, useState } from "react";
 import textConfig from "../textConfig";
 
-import music1 from "../music/music1.mp3";
-import music2 from "../music/music2.mp3";
-import music3 from "../music/music3.mp3";
+import music1 from "../music/music4.mp4";
+import music2 from "../music/music5.mp4";
+import music3 from "../music/music6.mp4";
 
 import cover1 from "../musiccover/music1.jpg";
 import cover2 from "../musiccover/music2.jpg";
